@@ -1,0 +1,70 @@
+[
+  {
+    "origin": "40.714224,-73.961452",
+    "destination": "41.878113,-87.629799",
+    "distance": "1,296 km",
+    "duration": "12 hours 18 mins",
+    "details": {
+      "driving": {
+        "summary": "I-80 W",
+        "start_address": "277 Bedford Ave, Brooklyn, NY 11211, USA",
+        "end_address": "302 S Federal St, Chicago, IL 60604, USA",
+        "start_coordinates": {
+          "lat": 40.7142332,
+          "lng": -73.96147710000001
+        },
+        "end_coordinates": {
+          "lat": 41.8781135,
+          "lng": -87.6297689
+        }
+      },
+      "walking": {
+        "summary": "PA-45 E",
+        "start_address": "277 Bedford Ave, Brooklyn, NY 11211, USA",
+        "end_address": "302 S Federal St, Chicago, IL 60604, USA",
+        "start_coordinates": {
+          "lat": 40.7142124,
+          "lng": -73.9614201
+        },
+        "end_coordinates": {
+          "lat": 41.8781034,
+          "lng": -87.6296996
+        }
+      }
+    }
+  },
+  {
+    "origin": "41.878113,-87.629799",
+    "destination": "36.162664,-86.781602",
+    "distance": "470 km",
+    "duration": "6 hours 45 mins",
+    "details": {
+      "driving": {
+        "summary": "I-65 S",
+        "start_address": "302 S Federal St, Chicago, IL 60604, USA",
+        "end_address": "201 6th Ave N, Nashville, TN 37219, USA",
+        "start_coordinates": {
+          "lat": 41.8781135,
+          "lng": -87.6297689
+        },
+        "end_coordinates": {
+          "lat": 36.1625734,
+          "lng": -86.78154409999999
+        }
+      },
+      "walking": {
+        "summary": "US-45 S",
+        "start_address": "302 S Federal St, Chicago, IL 60604, USA",
+        "end_address": "201 6th Ave N, Nashville, TN 37219, USA",
+        "start_coordinates": {
+          "lat": 41.87810289999999,
+          "lng": -87.6297697
+        },
+        "end_coordinates": {
+          "lat": 36.1626045,
+          "lng": -86.781564
+        }
+      }
+    }
+  }
+]
